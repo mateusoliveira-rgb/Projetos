@@ -1,0 +1,11 @@
+def consumo_do_aparelho(potencia, horas_dia):
+    gasto_mensal = (potencia * horas_dia * 30) / 1000
+    return gasto_mensal # Alinhado com a linha de cima
+
+nome = input("Digite o nome do aparelho: ")
+potencia = float(input("Digite a potência (W): "))
+horas = float(input("Digite o tempo médio de uso diário em horas (h): "))
+
+gasto = consumo_do_aparelho(potencia, horas)
+
+print(f"O gasto mensal estimado do(a) {nome} é de {gasto:.2f} kWh")

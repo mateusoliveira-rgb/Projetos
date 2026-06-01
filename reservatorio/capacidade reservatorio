@@ -1,0 +1,24 @@
+from colorama import init, Fore, Style
+print(Style.RESET_ALL)
+
+capacidade = float(input('Informe a capacidade total do reservatório (em Litros): '))
+medida_atual = float(input('Informe a medida atual do reservatório (em Litros): '))
+percentualreserv = medida_atual / capacidade
+
+if 0 <= percentualreserv <= 0.2:
+    print('Nível 1')
+    print (Fore.RED + 'Nível Muito baixo (CRÍTICO!)')
+elif 0.21 <= percentualreserv <= 0.4:
+    print('Nível 2')
+    print (Fore.YELLOW+ 'Nivel Baixo')
+elif 0.41 <= percentualreserv <= 0.6:
+    print('Nível 3')
+    print (Fore.GREEN + 'Nível Médio')
+elif 0.61 <= percentualreserv <= 0.8:
+    print('Nível 4')
+    print (Fore.CYAN + 'Nível Alto')
+elif 0.81 <= percentualreserv <= 1:
+    print('Nível 1')
+    print (Fore.BLUE + 'Nível Muito Alto (ALERTA!)')
+else:
+    print ('Revise valores. Fora da faixa')
